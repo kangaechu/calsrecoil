@@ -1,6 +1,6 @@
 module github.com/kangaechu/calsrecoil
 
-go 1.27.1
+go 1.27.5
 
 require google.golang.org/api v0.319.0
 
